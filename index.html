@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="index.js" defer></script>
+</head>
+<body>
+    <div class="grid grid-cols-4 gap-4">
+        <div class="bg-base-300 h-screen p-5">
+            <h2 class="text-2xl font-semibold">create task</h2>
+
+           <textarea data-newatr="something" id="task-Input" class="w-full mt-5 h-25 p-3"></textarea>
+
+
+            <button id="add-task-button" class="btn btn-primary">add Task</button>
+        </div>
+    
+        <div class="bg-base-200 col-span-3 p-5 h-screen">
+            <h2 class="text-2xl font-semibold">tasks list</h2>
+
+
+            <div id="task-parent" class="mt-5 grid gap-5 grid-cols-3" >
+                
+            </div> 
+
+        </div>
+           
+    </div>
+
+    
+</body>
+</html>
